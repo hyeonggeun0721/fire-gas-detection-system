@@ -78,17 +78,20 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-1061" mainComp="false" Show_id="false" Show_Val="false" Pos="168,-80" rotation="0" hflip="-1" vflip="1" label="Tunnel-1061" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="GND" IsBus="false" />
 
-<item itemtype="Led" CircId="Led-905" mainComp="false" Show_id="true" Show_Val="false" Pos="320,-200" rotation="0" hflip="1" vflip="1" label="정상 NORMAL" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Green" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Led" CircId="Led-905" mainComp="false" Show_id="true" Show_Val="false" Pos="320,-176" rotation="0" hflip="1" vflip="1" label="정상 NORMAL" idLabPos="-24,12" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Green" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Resistor" CircId="Resistor-2001" mainComp="false" Show_id="false" Show_Val="true" Pos="288,-200" rotation="90" hflip="1" vflip="1" label="Resistor-2001" idLabPos="-16,-24" labelrot="0" valLabPos="6,-6" valLabRot="-90" ShowProp="Resistance" Resistance="330 Ω" />
 
-<item itemtype="Tunnel" CircId="Tunnel-1063" mainComp="false" Show_id="false" Show_Val="false" Pos="288,-200" rotation="0" hflip="1" vflip="1" label="Tunnel-1063" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_G" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-1063" mainComp="false" Show_id="false" Show_Val="false" Pos="288,-224" rotation="0" hflip="1" vflip="1" label="Tunnel-1063" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_G" IsBus="false" />
 
-<item itemtype="Led" CircId="Led-906" mainComp="false" Show_id="true" Show_Val="false" Pos="400,-200" rotation="0" hflip="1" vflip="1" label="주의 WARNING" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Led" CircId="Led-906" mainComp="false" Show_id="true" Show_Val="false" Pos="400,-176" rotation="0" hflip="1" vflip="1" label="주의 WARNING" idLabPos="-24,12" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Resistor" CircId="Resistor-2002" mainComp="false" Show_id="false" Show_Val="true" Pos="368,-200" rotation="90" hflip="1" vflip="1" label="Resistor-2002" idLabPos="-16,-24" labelrot="0" valLabPos="6,-6" valLabRot="-90" ShowProp="Resistance" Resistance="330 Ω" />
 
-<item itemtype="Tunnel" CircId="Tunnel-1065" mainComp="false" Show_id="false" Show_Val="false" Pos="368,-200" rotation="0" hflip="1" vflip="1" label="Tunnel-1065" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_Y" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-1065" mainComp="false" Show_id="false" Show_Val="false" Pos="368,-224" rotation="0" hflip="1" vflip="1" label="Tunnel-1065" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_Y" IsBus="false" />
 
-<item itemtype="Led" CircId="Led-907" mainComp="false" Show_id="true" Show_Val="false" Pos="480,-200" rotation="0" hflip="1" vflip="1" label="화재 FIRE" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Red" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Led" CircId="Led-907" mainComp="false" Show_id="true" Show_Val="false" Pos="480,-176" rotation="0" hflip="1" vflip="1" label="화재 FIRE" idLabPos="-24,12" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Red" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Resistor" CircId="Resistor-2003" mainComp="false" Show_id="false" Show_Val="true" Pos="448,-200" rotation="90" hflip="1" vflip="1" label="Resistor-2003" idLabPos="-16,-24" labelrot="0" valLabPos="6,-6" valLabRot="-90" ShowProp="Resistance" Resistance="330 Ω" />
 
-<item itemtype="Tunnel" CircId="Tunnel-1067" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-200" rotation="0" hflip="1" vflip="1" label="Tunnel-1067" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_R" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-1067" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-224" rotation="0" hflip="1" vflip="1" label="Tunnel-1067" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="LED_R" IsBus="false" />
 
 <item itemtype="Push" CircId="Push-908" mainComp="false" Show_id="true" Show_Val="false" Pos="128,-200" rotation="0" hflip="1" vflip="1" label="불꽃 FLAME" idLabPos="-24,-32" labelrot="0" valLabPos="0,0" valLabRot="0" Norm_Close="false" Poles="1" />
 
@@ -132,9 +135,10 @@
 
 <item itemtype="Tunnel" CircId="Tunnel-1099" mainComp="false" Show_id="false" Show_Val="false" Pos="56,328" rotation="0" hflip="1" vflip="1" label="Tunnel-1099" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="GND" IsBus="false" />
 
-<item itemtype="Led" CircId="Led-913" mainComp="false" Show_id="true" Show_Val="false" Pos="560,-200" rotation="0" hflip="1" vflip="1" label="경종 BELL" idLabPos="-34,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Orange" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Led" CircId="Led-913" mainComp="false" Show_id="true" Show_Val="false" Pos="560,-176" rotation="0" hflip="1" vflip="1" label="경종 BELL" idLabPos="-24,12" labelrot="0" valLabPos="0,0" valLabRot="0" Color="Orange" Grounded="true" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="50 Ω" />
+<item itemtype="Resistor" CircId="Resistor-2004" mainComp="false" Show_id="false" Show_Val="true" Pos="528,-200" rotation="90" hflip="1" vflip="1" label="Resistor-2004" idLabPos="-16,-24" labelrot="0" valLabPos="6,-6" valLabRot="-90" ShowProp="Resistance" Resistance="330 Ω" />
 
-<item itemtype="Tunnel" CircId="Tunnel-1101" mainComp="false" Show_id="false" Show_Val="false" Pos="528,-200" rotation="0" hflip="1" vflip="1" label="Tunnel-1101" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="BUZ" IsBus="false" />
+<item itemtype="Tunnel" CircId="Tunnel-1101" mainComp="false" Show_id="false" Show_Val="false" Pos="528,-224" rotation="0" hflip="1" vflip="1" label="Tunnel-1101" idLabPos="-16,-24" labelrot="0" valLabPos="0,0" valLabRot="0" Name="BUZ" IsBus="false" />
 
 <item itemtype="SerialTerm" CircId="SerialTerm-914" mainComp="false" Show_id="true" Show_Val="false" Pos="-488,72" rotation="0" hflip="-1" vflip="1" label="관제실 PC" idLabPos="-20,-32" labelrot="0" valLabPos="0,0" valLabRot="0" Baudrate="9600 _Bauds" DataBits="8 _Bits" StopBits="1 _Bits" SerialMon="true" />
 
@@ -256,11 +260,8 @@
 
 <item itemtype="Connector" uid="Connector-1062" startpinid="Resistor-917-rPin" endpinid="Tunnel-1061-pin" pointList="152,-80,168,-80" />
 
-<item itemtype="Connector" uid="Connector-1064" startpinid="Led-905-lPin" endpinid="Tunnel-1063-pin" pointList="304,-200,288,-200" />
 
-<item itemtype="Connector" uid="Connector-1066" startpinid="Led-906-lPin" endpinid="Tunnel-1065-pin" pointList="384,-200,368,-200" />
 
-<item itemtype="Connector" uid="Connector-1068" startpinid="Led-907-lPin" endpinid="Tunnel-1067-pin" pointList="464,-200,448,-200" />
 
 <item itemtype="Connector" uid="Connector-1070" startpinid="Push-908-pinP0" endpinid="Tunnel-1069-pin" pointList="112,-200,96,-200" />
 
@@ -294,10 +295,17 @@
 
 <item itemtype="Connector" uid="Connector-1100" startpinid="AudioOut-912-rPin" endpinid="Tunnel-1099-pin" pointList="72,328,56,328" />
 
-<item itemtype="Connector" uid="Connector-1102" startpinid="Led-913-lPin" endpinid="Tunnel-1101-pin" pointList="544,-200,528,-200" />
 
 <item itemtype="Connector" uid="Connector-1104" startpinid="SerialTerm-914-pin0" endpinid="Tunnel-1103-pin" pointList="-464,64,-448,64" />
 
 <item itemtype="Connector" uid="Connector-1106" startpinid="SerialTerm-914-pin1" endpinid="Tunnel-1105-pin" pointList="-464,80,-448,80" />
 
+<item itemtype="Connector" uid="Connector-2011" startpinid="Tunnel-1063-pin" endpinid="Resistor-2001-lPin" pointList="288,-224,288,-216" />
+<item itemtype="Connector" uid="Connector-2012" startpinid="Resistor-2001-rPin" endpinid="Led-905-lPin" pointList="288,-184,288,-176,304,-176" />
+<item itemtype="Connector" uid="Connector-2013" startpinid="Tunnel-1065-pin" endpinid="Resistor-2002-lPin" pointList="368,-224,368,-216" />
+<item itemtype="Connector" uid="Connector-2014" startpinid="Resistor-2002-rPin" endpinid="Led-906-lPin" pointList="368,-184,368,-176,384,-176" />
+<item itemtype="Connector" uid="Connector-2015" startpinid="Tunnel-1067-pin" endpinid="Resistor-2003-lPin" pointList="448,-224,448,-216" />
+<item itemtype="Connector" uid="Connector-2016" startpinid="Resistor-2003-rPin" endpinid="Led-907-lPin" pointList="448,-184,448,-176,464,-176" />
+<item itemtype="Connector" uid="Connector-2017" startpinid="Tunnel-1101-pin" endpinid="Resistor-2004-lPin" pointList="528,-224,528,-216" />
+<item itemtype="Connector" uid="Connector-2018" startpinid="Resistor-2004-rPin" endpinid="Led-913-lPin" pointList="528,-184,528,-176,544,-176" />
 </circuit>
