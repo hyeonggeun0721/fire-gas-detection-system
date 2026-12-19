@@ -18,7 +18,7 @@ OBJCOPY = avr-objcopy
 TARGET = main
 SRCS = main.c debounce.c lcd.c adc.c temp.c gas.c servo.c fire_logic.c uart.c buzzer.c buzzer_seq.c
 
-CFLAGS = -Wall -Os -mmcu=$(MCU) -DF_CPU=$(F_CPU)
+CFLAGS = -Wall -Wextra -Os -mmcu=$(MCU) -DF_CPU=$(F_CPU)
 
 HOST_CC = cc
 HOST_CFLAGS = -Wall -Wextra -std=c99
